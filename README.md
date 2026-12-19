@@ -1,4 +1,10 @@
-# DialogueFlow
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/hero-light.svg" />
+    <img src="docs/assets/hero-light.svg" alt="DialogueFlow. Conversations, authored in Godot." width="100%" />
+  </picture>
+</p>
 
 A reusable, modular conversation system for **Godot 4** built with **Rust** through [godot-rust](https://godot-rust.github.io/).
 
