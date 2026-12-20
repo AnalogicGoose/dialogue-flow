@@ -48,6 +48,17 @@ Conversation text, speakers, choices, graph connections, and other content shoul
 
 The architecture is intentionally split into separate responsibilities:
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/diagrams/core-design-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/diagrams/core-design-light.svg" />
+    <img src="docs/assets/diagrams/core-design-light.svg" alt="Conversation Resources lead to the Conversation Graph, then the Rust Runtime, which feeds the Dialogue UI and External Game Systems." width="100%" />
+  </picture>
+</p>
+
+<details>
+<summary>Text version</summary>
+
 ```text
 Conversation Resources
         |
@@ -61,6 +72,8 @@ Rust Runtime
         |
         +------> External Game Systems
 ```
+
+</details>
 
 ### Rust
 
@@ -95,6 +108,17 @@ A conversation is modeled as a **directed graph**, not a tree.
 
 This allows different branches to naturally reconnect to the same node:
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/diagrams/conversation-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/diagrams/conversation-graph-light.svg" />
+    <img src="docs/assets/diagrams/conversation-graph-light.svg" alt="Entry branches to Branch A and Branch B, which both reach Shared Dialogue, then End." width="100%" />
+  </picture>
+</p>
+
+<details>
+<summary>Text version</summary>
+
 ```text
             +--> Branch A --+
             |               |
@@ -102,6 +126,8 @@ Entry ------+               +--> Shared Dialogue --> End
             |               |
             +--> Branch B --+
 ```
+
+</details>
 
 No special merge node is required. Multiple nodes may simply reference the same destination.
 
@@ -137,6 +163,17 @@ The dialogue system does not need to know what those events mean. External syste
 
 Likewise, conversations will be able to receive external events:
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/diagrams/incoming-events-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/diagrams/incoming-events-light.svg" />
+    <img src="docs/assets/diagrams/incoming-events-light.svg" alt="GateSystem sends an event to the Dialogue Runtime, which reaches WaitForEvent(&quot;gate_opened&quot;)." width="100%" />
+  </picture>
+</p>
+
+<details>
+<summary>Text version</summary>
+
 ```text
 GateSystem
     |
@@ -146,6 +183,8 @@ Dialogue Runtime
     v
 WaitForEvent("gate_opened")
 ```
+
+</details>
 
 This keeps the conversation system independent from inventory, quests, combat, world logic, and other game-specific systems.
 
@@ -194,6 +233,17 @@ The long-term authoring goal is a dedicated Godot graph editor built around Godo
 
 The intended workflow is similar to:
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/diagrams/editor-workflow-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/diagrams/editor-workflow-light.svg" />
+    <img src="docs/assets/diagrams/editor-workflow-light.svg" alt="Editor workflow: Entry, Speech: Guard, then Response A and Response B, leading to Event and Condition, which converge on Shared Speech, then End." width="100%" />
+  </picture>
+</p>
+
+<details>
+<summary>Text version</summary>
+
 ```text
 [Entry]
    |
@@ -216,6 +266,8 @@ The intended workflow is similar to:
              v
             [End]
 ```
+
+</details>
 
 The graph editor will eventually handle node creation, connection rules, validation, node positioning, Undo/Redo, and other authoring features.
 
