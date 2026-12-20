@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" fill="none" role="img" aria-label="Editor workflow: Entry, Speech: Guard, then Response A and Response B, leading to Event and Condition, which converge on Shared Speech, then End">
+  <title>Editor workflow: Entry, Speech: Guard, then Response A and Response B, leading to Event and Condition, which converge on Shared Speech, then End</title>
+  <rect width="1200" height="760" rx="28" fill="#F5F5F7" />
+  <rect x="485.0" y="42.0" width="230" height="56" rx="14" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+  <text x="600" y="77" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2" fill="#1D1D1F">Entry</text>
+  <rect x="485.0" y="152.0" width="230" height="56" rx="14" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+  <text x="600" y="187" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2" fill="#1D1D1F">Speech: Guard</text>
+  <rect x="265.0" y="282.0" width="230" height="56" rx="14" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+  <text x="380" y="317" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2" fill="#1D1D1F">Response A</text>
+  <rect x="705.0" y="282.0" width="230" height="56" rx="14" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+  <text x="820" y="317" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2" fill="#1D1D1F">Response B</text>
+  <rect x="265.0" y="402.0" width="230" height="56" rx="14" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+  <text x="380" y="437" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2" fill="#1D1D1F">Event</text>
+  <rect x="705.0" y="402.0" width="230" height="56" rx="14" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+  <text x="820" y="437" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2" fill="#1D1D1F">Condition</text>
+  <rect x="485.0" y="532.0" width="230" height="56" rx="14" fill="#FFFFFF" stroke="#0071E3" stroke-width="1.5" />
+  <text x="600" y="567" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2" fill="#1D1D1F">Shared Speech</text>
+  <rect x="485.0" y="642.0" width="230" height="56" rx="14" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+  <text x="600" y="677" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2" fill="#1D1D1F">End</text>
+  <path d="M600,98.0 L600,143.0" stroke="#D2D2D7" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  <polygon points="600,152.0 595.5,143.0 604.5,143.0" fill="#D2D2D7" />
+  <path d="M600,208.0 L600.0,231.0 Q600,245.0 586.0,245.0 L394.0,245.0 Q380,245.0 380.0,259.0 L380,273.0" stroke="#D2D2D7" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  <polygon points="380,282.0 375.5,273.0 384.5,273.0" fill="#D2D2D7" />
+  <path d="M600,208.0 L600.0,231.0 Q600,245.0 614.0,245.0 L806.0,245.0 Q820,245.0 820.0,259.0 L820,273.0" stroke="#D2D2D7" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  <polygon points="820,282.0 815.5,273.0 824.5,273.0" fill="#D2D2D7" />
+  <path d="M380,338.0 L380,393.0" stroke="#D2D2D7" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  <polygon points="380,402.0 375.5,393.0 384.5,393.0" fill="#D2D2D7" />
+  <path d="M820,338.0 L820,393.0" stroke="#D2D2D7" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  <polygon points="820,402.0 815.5,393.0 824.5,393.0" fill="#D2D2D7" />
+  <path d="M380,458.0 L380.0,481.0 Q380,495.0 394.0,495.0 L586.0,495.0 Q600,495.0 600.0,509.0 L600,523.0" stroke="#0071E3" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  <polygon points="600,532.0 595.5,523.0 604.5,523.0" fill="#0071E3" />
+  <path d="M820,458.0 L820.0,481.0 Q820,495.0 806.0,495.0 L614.0,495.0 Q600,495.0 600.0,509.0 L600,523.0" stroke="#0071E3" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  <polygon points="600,532.0 595.5,523.0 604.5,523.0" fill="#0071E3" />
+  <path d="M600,588.0 L600,633.0" stroke="#D2D2D7" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  <polygon points="600,642.0 595.5,633.0 604.5,633.0" fill="#D2D2D7" />
+</svg>

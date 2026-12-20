@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" fill="none" role="img" aria-label="GateSystem sends an event to the Dialogue Runtime, which reaches WaitForEvent(&quot;gate_opened&quot;)">
+  <title>GateSystem sends an event to the Dialogue Runtime, which reaches WaitForEvent("gate_opened")</title>
+  <rect width="1200" height="200" rx="28" fill="#161617" />
+  <rect x="70.0" y="68.0" width="240" height="64" rx="14" fill="#1D1D1F" stroke="#424245" stroke-width="1" />
+  <text x="190" y="107" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2" fill="#F5F5F7">GateSystem</text>
+  <rect x="400.0" y="68.0" width="280" height="64" rx="14" fill="#1D1D1F" stroke="#2997FF" stroke-width="1.5" />
+  <text x="540" y="107" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2" fill="#F5F5F7">Dialogue Runtime</text>
+  <rect x="750.0" y="68.0" width="380" height="64" rx="14" fill="#1D1D1F" stroke="#424245" stroke-width="1" />
+  <text x="940" y="107" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="18" font-weight="400" letter-spacing="0" fill="#F5F5F7">WaitForEvent("gate_opened")</text>
+  <path d="M310,100 L391,100" stroke="#424245" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  <polygon points="400,100 391,95.5 391,104.5" fill="#424245" />
+  <path d="M680,100 L741,100" stroke="#424245" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  <polygon points="750,100 741,95.5 741,104.5" fill="#424245" />
+</svg>
